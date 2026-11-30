@@ -41,7 +41,7 @@ GTC starts over with today's tools.
 |---|---|---|
 | **Language** | C++ engine with most of the UI and logic in Lua scripts | C++20 throughout; the UI is declarative QML backed by compiled C++ |
 | **Rendering** | OpenGL / DirectX 9 (via ANGLE) | Qt scene graph: **Direct3D 11, Direct3D 12, Vulkan or OpenGL**, your choice |
-| **Memory use** | Can peak above 4 GB | **600–700 MB**, stable (see below) |
+| **Memory use** | Can peak above 4 GB | **300–600 MB**, stable (see below) |
 | **Asset loading** | Loaded on the main thread | Sprite sheets decoded on **worker threads**, never blocking a frame; unused textures are freed |
 | **Modern features** | Missing or partial, often server-specific | Built to match the original client, screen by screen |
 | **Protocol errors** | A malformed packet can crash the client or drop the connection | Every read is bounds-checked; a bad message is skipped, the session keeps running |
@@ -51,7 +51,7 @@ GTC starts over with today's tools.
 
 | | OTC-based client (GunzOTC) | GTC |
 |---|---|---|
-| RAM in game, with HD sprites | peaks at **more than 4 GB** | **600–700 MB**, stable |
+| RAM in game, with HD sprites | peaks at **more than 4 GB** | **300–600 MB**, stable |
 
 GTC keeps memory use low by design: no scripting VM holding the whole interface, sprite sheets decoded on demand
 and released when no longer used, and compact game-state stores in plain C++. Memory stays flat over long play
