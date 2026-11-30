@@ -135,6 +135,29 @@ GTC opens on a new start screen designed for Gunzodus (screenshots above).
 GTC Helper is an assistant built into the client in C++, not a script running on top of it. Open it with the
 **GTC Helper** button under the Store button. Settings are saved automatically, with presets you can switch between.
 
+<table>
+  <tr>
+    <td width="33%"><a href="docs/images/helper-healing.png"><img src="docs/images/helper-healing.png" alt="GTC Helper Healing"></a></td>
+    <td width="33%"><a href="docs/images/helper-target.png"><img src="docs/images/helper-target.png" alt="GTC Helper Target"></a></td>
+    <td width="33%"><a href="docs/images/helper-shooter.png"><img src="docs/images/helper-shooter.png" alt="GTC Helper Shooter"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Healing</td>
+    <td align="center">Target</td>
+    <td align="center">Shooter</td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="docs/images/helper-tools.png"><img src="docs/images/helper-tools.png" alt="GTC Helper Tools"></a></td>
+    <td width="33%"><a href="docs/images/helper-cavebot.png"><img src="docs/images/helper-cavebot.png" alt="GTC Helper CaveBot"></a></td>
+    <td width="33%"><a href="docs/images/helper-extras.png"><img src="docs/images/helper-extras.png" alt="GTC Helper Extras"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Tools</td>
+    <td align="center">CaveBot</td>
+    <td align="center">Extras</td>
+  </tr>
+</table>
+
 - **Healing:** health and mana potions, healing spells and runes with conditions, and **Heal Friend** for other
   players
 - **Targeting:** target lists, stand or chase, stance, and coordination with the Shooter so the two never fight
